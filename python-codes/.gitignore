@@ -4,6 +4,8 @@ tensorflow-venv/
 
 .idea/
 
+.env
+
 .venv/
 
 .vscode/
