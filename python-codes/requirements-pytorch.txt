@@ -1,0 +1,25 @@
+streamlit
+scikit-learn==1.5.2
+nltk>=3.8.1
+svgling
+pandas
+numpy
+ipykernel
+scikeras
+matplotlib
+python-dotenv
+langchain_community
+pypdf
+beautifulsoup4
+arxiv
+pymupdf
+wikipedia
+langchain-text-splitters
+langchain
+lxml
+langchain-openai
+chromadb
+torch>=2.0.0 --extra-index-url https://download.pytorch.org/whl/cu121
+transformers>=4.34.0
+sentence-transformers
+langchain_huggingface

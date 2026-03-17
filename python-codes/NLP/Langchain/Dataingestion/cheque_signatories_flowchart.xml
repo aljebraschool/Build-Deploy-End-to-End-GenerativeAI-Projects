@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flowchart>
+    <Start>
+        <Question>Who is signing the cheque?</Question>
+    </Start>
+    <Decision>
+        <Question>Is it Babalakin (BOB), Olawale Akanni (OA), or C Signatories?</Question>
+        <Paths>
+            <Path>
+                <Name>Babalakin (BOB)</Name>
+                <Details>
+                    <Point>A Signatory</Point>
+                    <Point>Can sign cheques singlehandedly</Point>
+                    <Point>No limit on cheque amount</Point>
+                </Details>
+            </Path>
+            <Path>
+                <Name>Olawale Akanni (OA)</Name>
+                <Details>
+                    <Point>B Signatory</Point>
+                    <Point>Cannot sign singlehandedly</Point>
+                    <Point>Requires one C Signatory</Point>
+                    <Point>Limit: 10 million naira</Point>
+                </Details>
+            </Path>
+            <Path>
+                <Name>C Signatories</Name>
+                <Details>
+                    <Point>T.O. Tola Oshobi & A.G.A Adaralegbe Adebayo</Point>
+                    <Point>Can jointly sign cheques</Point>
+                    <Point>Limits:</Point>
+                    <SubPoint>≤ 2.5 million naira (Bank A)</SubPoint>
+                    <SubPoint>≤ 1.5 million naira (Bank B)</SubPoint>
+                    <Point>Cannot sign beyond these limits</Point>
+                </Details>
+            </Path>
+        </Paths>
+    </Decision>
+    <End />
+</Flowchart>

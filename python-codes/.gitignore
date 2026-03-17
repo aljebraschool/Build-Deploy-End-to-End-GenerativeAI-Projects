@@ -1,6 +1,12 @@
-venv/
+pytorch-venv/
+
+tensorflow-venv/
 
 .idea/
+
+.venv/
+
+.vscode/
 
 logs/
 
