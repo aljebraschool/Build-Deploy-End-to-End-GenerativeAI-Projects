@@ -52,7 +52,7 @@ Follow these instructions to set up the environment and run the projects on your
 
 1. **Clone the repository:**
    ```bash
-   git clone [project url](https://github.com/aljebraschool/Build-Deploy-End-to-End-GenerativeAI-Projects.git)
+   git clone https://github.com/aljebraschool/Build-Deploy-End-to-End-GenerativeAI-Projects.git
    cd GenerativeAI_Projects
    ```
 
